@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Aman530680/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
+| [3983-subsequence-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -19,4 +20,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Aman530680/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
