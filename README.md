@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/Aman530680/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -24,4 +25,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
+## Array
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
