@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Aman530680/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [3499-maximize-active-section-with-trade-i](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3983-subsequence-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -72,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1260-shift-2d-grid](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1260-shift-2d-grid) |
+## Enumeration
+|  |
+| ------- |
+| [3499-maximize-active-section-with-trade-i](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 <!---LeetCode Topics End-->
