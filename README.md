@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -73,10 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Simulation
 |  |
 | ------- |
