@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1844-replace-all-digits-with-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Aman530680/Leetcode_Solutions/tree/master/0044-wildcard-matching) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/Aman530680/Leetcode_Solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aman530680/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
